@@ -1,0 +1,11 @@
+frontend/
+data/
+.git/
+.DS_Store
+*.md
+__pycache__/
+*.pyc
+backend/expensesnap.db
+backend/uploads/*
+backend/exports/*
+.claude/

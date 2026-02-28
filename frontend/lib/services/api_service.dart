@@ -13,7 +13,7 @@ class ImportResult {
 }
 
 class ApiService {
-  static const _base = AppConstants.apiBaseUrl;
+  static String get _base => AppConstants.apiBaseUrl;
 
   // ─── Receipts ───
 
