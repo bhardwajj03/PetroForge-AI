@@ -1,0 +1,7 @@
+#,Date,Merchant,Category,Amount,Currency,Notes
+1,2025-02-15,Starbucks Coffee,Food & Dining,7.45,USD,Morning coffee and pastry
+2,2025-02-16,Uber Technologies,Transportation,24.50,USD,Ride to office
+3,2025-02-17,Hilton Garden Inn,Travel,189.00,USD,One night hotel stay
+4,2025-02-18,Office Depot,Office Supplies,45.99,USD,Printer paper and pens
+5,2025-02-19,Chipotle Mexican Grill,Food & Dining,12.85,USD,Lunch meeting
+,,,,TOTAL: $279.79,,

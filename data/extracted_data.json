@@ -1,0 +1,42 @@
+[
+  {
+    "merchant": "Starbucks Coffee",
+    "amount": 7.45,
+    "date": "2025-02-15",
+    "category": "Food & Dining",
+    "currency": "USD",
+    "notes": "Morning coffee and pastry"
+  },
+  {
+    "merchant": "Uber Technologies",
+    "amount": 24.50,
+    "date": "2025-02-16",
+    "category": "Transportation",
+    "currency": "USD",
+    "notes": "Ride to office"
+  },
+  {
+    "merchant": "Hilton Garden Inn",
+    "amount": 189.00,
+    "date": "2025-02-17",
+    "category": "Travel",
+    "currency": "USD",
+    "notes": "One night hotel stay"
+  },
+  {
+    "merchant": "Office Depot",
+    "amount": 45.99,
+    "date": "2025-02-18",
+    "category": "Office Supplies",
+    "currency": "USD",
+    "notes": "Printer paper and pens"
+  },
+  {
+    "merchant": "Chipotle Mexican Grill",
+    "amount": 12.85,
+    "date": "2025-02-19",
+    "category": "Food & Dining",
+    "currency": "USD",
+    "notes": "Lunch meeting"
+  }
+]

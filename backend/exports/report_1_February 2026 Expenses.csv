@@ -1,0 +1,10 @@
+Receipt ID,Date,Merchant,Category,Amount (AED),Payment Method,Description,Status
+RCP001,2026-02-25,Starbucks Coffee,Meals & Entertainment,45.50,Visa,Team meeting refreshments,Pending
+RCP002,2026-02-24,ENOC Gas Station,Transportation,180.00,Cash,Site visit fuel,Pending
+RCP003,2026-02-23,Carrefour Hypermarket,Office Supplies,287.35,Mastercard,Office supplies restock,Pending
+RCP004,2026-02-22,Uber,Transportation,67.80,Visa,Client meeting transport,Pending
+RCP005,2026-02-20,Marriott Hotel,Accommodation,1250.00,Amex,Abu Dhabi client visit,Pending
+RCP006,2026-02-18,Emirates Airlines,Travel,2340.00,Amex,Mumbai project kickoff,Pending
+RCP007,2026-02-17,Amazon.ae,Office Supplies,459.00,Visa,IT equipment,Pending
+RCP008,2026-02-15,Du Telecom,Communication,525.00,Direct Debit,Monthly business phone,Pending
+TOTAL,,,,5154.65,,,

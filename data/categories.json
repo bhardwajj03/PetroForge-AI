@@ -1,0 +1,36 @@
+{
+  "categories": [
+    {
+      "name": "Food & Dining",
+      "keywords": ["restaurant", "cafe", "coffee", "pizza", "burger", "starbucks", "mcdonald", "subway"]
+    },
+    {
+      "name": "Transportation",
+      "keywords": ["uber", "lyft", "taxi", "gas", "shell", "chevron", "parking"]
+    },
+    {
+      "name": "Office Supplies",
+      "keywords": ["staples", "office depot", "amazon", "best buy"]
+    },
+    {
+      "name": "Travel",
+      "keywords": ["hotel", "marriott", "hilton", "airline", "flight", "airbnb"]
+    },
+    {
+      "name": "Utilities",
+      "keywords": ["electric", "water", "internet", "phone", "verizon"]
+    },
+    {
+      "name": "Entertainment",
+      "keywords": ["cinema", "movie", "theater", "concert", "netflix"]
+    },
+    {
+      "name": "Healthcare",
+      "keywords": ["pharmacy", "cvs", "walgreens", "hospital", "clinic"]
+    },
+    {
+      "name": "Other",
+      "keywords": []
+    }
+  ]
+}
